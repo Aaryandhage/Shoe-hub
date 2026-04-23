@@ -1,7 +1,7 @@
 function Footer() {
   return (
-    <footer className="bg-dark text-white text-center p-3">
-      <p>© 2026 Shoe Hub</p>
+    <footer className="premium-footer">
+      <p style={{ margin: 0 }}>© {new Date().getFullYear()} Shoe Hub. All rights reserved.</p>
     </footer>
   );
 }
